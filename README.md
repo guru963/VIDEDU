@@ -20,7 +20,19 @@ The platform integrates **generative AI**, **programmatic animation**, **text-to
 - Designed for extensibility (quizzes, dashboards, learning paths)
 
 ---
+### Demo Video
 
+A demonstration of the platform is available at the link below:
+
+**Demo Video (Google Drive):**  
+https://drive.google.com/file/d/1kyk3AmCIUy7WD1mPUaF7-VpP0RLICYcl/view
+
+---
+### Demo Images
+![UI Layout 1](https://github.com/guru963/VIDEDU/blob/main/asstets/Screenshot%202025-12-31%20150530.png)
+![UI Layout 2](https://github.com/guru963/VIDEDU/blob/main/asstets/Screenshot%202025-12-31%20150547.png)
+
+---
 ## Project Structure
 ```text
 videdu.ai/
@@ -132,6 +144,9 @@ http://localhost:8501
 ---
 
 ### System Pipeline / Architecture
+Architecture Diagram
+![UI Layout 3](https://github.com/guru963/VIDEDU/blob/main/asstets/Screenshot%202025-12-31%20150657.png)
+
 ```text
 User Input (Topic)
 ↓
@@ -150,14 +165,6 @@ MoviePy + FFmpeg
 Streamlit
 (Web Interface & Output)
 ```
-
----
-### Demo Video
-
-A demonstration of the platform is available at the link below:
-
-**Demo Video (Google Drive):**  
-https://drive.google.com/file/d/XXXXXXXXXXXX/view
 
 ---
 
