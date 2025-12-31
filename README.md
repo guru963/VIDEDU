@@ -1,128 +1,197 @@
+# VidEdu – AI-Powered Python Learning Platform
 
-# 🐍 VidEdu - AI-Powered Python Learning Platform 🚀  
+## Overview
 
-## 🌟 Overview  
-VidEdu is an **AI-driven Python learning platform** that automatically generates **educational videos**, **adaptive quizzes**, and **learning insights**. It creates **tutorials with animations, scripts, and voice narration** to make Python learning interactive and effective.
+VidEdu is an AI-driven educational platform designed to automatically generate **high-quality Python tutorial videos**.  
+The system converts a user-selected Python topic into a **structured educational script**, **animated visual explanations**, and **synchronized voice narration**, delivering a complete learning experience through a web-based interface.
 
----
-
-## ✨ Features  
-
-✅ **AI-Generated Python Tutorial Videos** 🎥  
-✅ **Adaptive Quizzes with Performance Analysis** 📝  
-✅ **Manim-Powered Animations** 🎨  
-✅ **Text-to-Speech Narration (gTTS)** 🗣  
-✅ **Personalized Learning Paths & Progress Tracking** 📊  
-✅ **Peer Collaboration (Study Groups & Live Sessions)** 🤝  
-✅ **Interactive AI Chatbot for Assistance** 💬  
+The platform integrates **generative AI**, **programmatic animation**, **text-to-speech**, and **video processing** into a single automated pipeline.
 
 ---
 
-## 🚀 Live Demo  
+## Key Capabilities
 
-🔗 **Access the Web App**: [ngrok URL - To be provided]  
-
-📌 **Note:** The ngrok URL may change upon restart. If you face any issues, contact the team for an updated link.
+- AI-generated Python tutorial scripts using Gemini
+- Automated Manim animation generation
+- Voice narration using text-to-speech
+- Video and audio synchronization
+- Modular backend architecture
+- Streamlit-based interactive frontend
+- Designed for extensibility (quizzes, dashboards, learning paths)
 
 ---
 
-## 🏃‍♂️ Running the Application Locally  
+## Project Structure
+```text
+videdu.ai/
+│
+├── backend/
+│ └── content_generator/
+│ ├── data/
+│ ├── audio_gen.py
+│ ├── auth.py
+│ ├── chatbot.py
+│ ├── check.py
+│ ├── code_ch.py
+│ ├── config.py
+│ ├── dashboard.py
+│ ├── database.py
+│ ├── db_utils.py
+│ ├── forum.py
+│ ├── video_gen.py
+│ ├── learning_path.py
+│ ├── logo.jpeg
+│ ├── main.py
+│ ├── peer_collaboration.py
+│ ├── requirements.txt
+│ ├── audio.py
+│ ├── quiz.py
+│ ├── video_club/
+│ └── utils/
+│
+├── static/
+│ └── outputs/
+│
+├── utils/
+│
+├── .gitignore
+├── README.md
+```
 
-To run the project on your local machine, follow these steps:
+---
 
-### **1️⃣ Prerequisites**  
-- **Python 3.8 or higher**  
-- **FFmpeg** (for video/audio processing)  
+## Technology Stack
 
-### **2️⃣ Clone the Repository**  
+| Layer | Technology |
+|------|------------|
+| AI Script Generation | Gemini API |
+| Animation Engine | Manim |
+| Voice Narration | gTTS |
+| Video Processing | MoviePy, FFmpeg |
+| Frontend | Streamlit |
+| Backend | Python |
+| Data Handling | SQLite / File-based storage |
+
+---
+
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3.8 or higher
+- FFmpeg installed and available in system PATH
+- A valid Gemini API key
+
+---
+
+### Clone the Repository
+
 ```bash
-git clone https://github.com/navanthiga/gdg_final.git
-cd backend
-cd content_generator
+git clone https://github.com/<your-username>/videdu-ai.git
+cd videdu-ai/backend/content_generator
+```
+### Create and Activate Virtual Environment
+```bash
+python -m venv .venv
 ```
 
-### **3️⃣ Set Up Environment**  
-Create a `.env` file in the project root and add your **Gemini API key**:  
+### Windows (PowerShell):
+
+```bash
+.\.venv\Scripts\Activate.ps1
 ```
+### Environment Configuration
+
+Create a .env file in the project root:
+
+```bash
 GEMINI_API_KEY=your_api_key_here
 ```
-
-### **4️⃣ Install Required Dependencies**  
-Download the `requirements.txt` file and install dependencies:  
+### Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
-
-
-
-### **5️⃣ Run the Application**  
+### Running the Application
 ```bash
-streamlit run main2.py
+streamlit run main.py
 ```
-This will launch the web app at **http://localhost:8501**.
+### The application will be available at:
+```bash
+http://localhost:8501
+```
+---
+### Application Workflow
+
+- User selects a Python topic  
+- Gemini generates a structured educational script  
+- Manim produces animated explanations  
+- gTTS converts the script into voice narration  
+- MoviePy synchronizes video and audio  
+- Streamlit serves the final tutorial video to the user  
 
 ---
 
-## 🌍 Deploying via ngrok  
-
-If you want to **deploy the app using ngrok**, follow these steps:
-
-### **1️⃣ Install ngrok**  
-Download ngrok from [ngrok.com](https://ngrok.com/download) and set it up.
-
-### **2️⃣ Run the Web App Locally**  
-```bash
-streamlit run main2.py
+### System Pipeline / Architecture
+```text
+User Input (Topic)
+↓
+Gemini API
+(Script Generation)
+↓
+Manim
+(Animation Rendering)
+↓
+gTTS
+(Voice Narration)
+↓
+MoviePy + FFmpeg
+(Audio–Video Synchronization)
+↓
+Streamlit
+(Web Interface & Output)
 ```
 
-### **3️⃣ Start ngrok**  
-Open a new terminal and run:  
-```bash
-ngrok http 8501
-```
-This will generate a **public URL** like:  
-```
-https://random-string.ngrok.io
-```
-Share this link with **evaluators** to access the app.
+---
+### Demo Video
 
-📌 **Note:** The ngrok URL expires after some time. Restart ngrok if needed.
+A demonstration of the platform is available at the link below:
+
+**Demo Video (Google Drive):**  
+https://drive.google.com/file/d/XXXXXXXXXXXX/view
 
 ---
 
+### Design Principles
 
-
-## 🛠 How It Works  
-
-1️⃣ **User selects a Python topic.**  
-2️⃣ **Gemini API generates a tutorial script.**  
-3️⃣ **Manim creates animations.**  
-4️⃣ **gTTS generates voice narration.**  
-5️⃣ **MoviePy merges video & audio.**  
-6️⃣ **Streamlit serves the final output.**  
-7️⃣ **Users take adaptive quizzes & track progress.**  
-
-📌 **Component Breakdown:**
-
-| Component        | Function |
-|-----------------|----------|
-| **Gemini API**  | Generates Python tutorial script |
-| **Manim**       | Creates animations |
-| **gTTS**        | Converts text to speech |
-| **MoviePy**     | Merges video & audio |
-| **Streamlit**   | Runs the web interface |
+- AI output treated as untrusted input and validated before execution  
+- Modular pipeline for easy extension and debugging  
+- Clean separation between generation, rendering, and presentation  
+- Production-oriented error handling and logging  
+- Reproducible and automated content generation  
 
 ---
 
+### Future Enhancements
 
+- Adaptive quizzes with performance analytics  
+- User authentication and progress tracking  
+- Topic-wise learning paths  
+- Multi-language tutorial generation  
+- Instructor voice customization  
+- Cloud deployment support  
 
-## ❓ FAQ  
+---
 
-**Q: The app isn’t running! What should I do?**  
-A: Make sure you installed `requirements.txt`, have `FFmpeg`, and set up the `.env` file correctly.  
+### License
 
-**Q: ngrok link expired. How can I get a new one?**  
-A: Restart ngrok by running `ngrok http 8501` again.  
+- This project is licensed under the MIT License  
+- You are free to use, modify, and distribute this software with attribution  
 
-**Q: How do I get my Gemini API key?**  
-A: Sign up on Google AI’s Gemini API portal and generate a key.
+---
+
+### Author
+
+- **Guru Divya Darshini U**  
+- AI-Driven Educational Systems  
+- Python | Generative AI | Educational Technology  
+---
