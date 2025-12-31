@@ -1,0 +1,37 @@
+# Core UI
+streamlit
+streamlit-ace
+
+# Google Gemini
+google-generativeai
+google-api-python-client
+google-auth
+google-auth-httplib2
+googleapis-common-protos
+
+# Text to speech
+gTTS
+pydub
+
+# Video processing
+moviepy
+ffmpeg
+
+# Math animations (if used)
+manim
+
+# NLP + Sentiment analysis
+nltk
+
+# Plotting
+plotly
+altair
+
+# ML preprocessing
+scikit-learn
+numpy
+pandas
+
+# Utility
+python-dotenv
+requests
